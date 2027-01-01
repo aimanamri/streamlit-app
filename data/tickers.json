@@ -1,6 +1,8 @@
 {
- "errors": {},
- "generated_at": "2026-12-15T21:31:48Z",
+ "errors": {
+  "NASDAQ": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)"
+ },
+ "generated_at": "2027-01-01T09:38:25Z",
  "markets": {
   "Bursa Malaysia": {
    "count": 947,
